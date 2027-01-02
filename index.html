@@ -167,6 +167,22 @@ section{padding:84px 0}
 footer{background:var(--cream2);border-top:1px solid var(--line);padding:40px 0;text-align:center;font-size:.88rem;color:var(--muted)}
 footer img{height:70px;margin:0 auto 12px;mix-blend-mode:multiply}
 footer a{color:var(--gold-d);text-decoration:none}
+
+/* january offer */
+.offer-pill{display:inline-flex;align-items:center;gap:.45em;margin-top:12px;padding:.46em 1.05em;border-radius:999px;background:#fff;border:1px solid var(--gold);color:var(--brown);font-size:.82rem;font-weight:500;letter-spacing:.02em;text-decoration:none;box-shadow:0 8px 20px -14px rgba(59,42,32,.45);transition:background .2s,transform .2s}
+.offer-pill:hover{background:#fbf1e6;transform:translateY(-1px)}
+.offer-pill b{color:var(--gold-d);font-weight:600}
+.jan-offer{background:var(--brown);color:var(--cream);padding:64px 0}
+.jan-offer .offer-box{max-width:860px;margin:0 auto;text-align:center;border:1px solid rgba(217,178,122,.55);border-radius:22px;padding:44px 32px;background:rgba(255,255,255,.04)}
+.jan-offer .eyebrow{color:#d9b27a;margin-bottom:6px}
+.jan-offer h2{color:#fff;font-size:clamp(2rem,4.5vw,2.9rem);line-height:1.12;margin:.15em 0 .25em}
+.jan-offer .offer-price{font-family:'Cormorant Garamond',serif;font-size:clamp(1.6rem,3.4vw,2.2rem);color:#e6c592;font-weight:600;margin:.2em 0 .55em}
+.jan-offer p.offer-copy{color:#e9d8c6;max-width:36em;margin:0 auto .55em;font-size:1.02rem;line-height:1.6}
+.jan-offer p.offer-dates{color:#d9b27a;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;font-weight:500;margin:0 auto 1.6em}
+.jan-offer .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.jan-offer .btn-line{color:#e9d8c6;border-color:#d9b27a}
+@media(max-width:600px){.jan-offer{padding:48px 0}.jan-offer .offer-box{padding:32px 20px}}
+.menu li.offer-row{background:#fbf5eb;margin:0 -10px 4px;padding:10px;border-radius:10px;border-bottom:1px solid #e5cca6}
 </style>
 </head>
 <body>
@@ -175,6 +191,7 @@ footer a{color:var(--gold-d);text-decoration:none}
     <a class="brand" href="#top" aria-label="Glow With You home"><img src="/img/logo.png" alt="Glow With You logo"></a>
     <nav>
       <a href="#about">Meet Jenny</a>
+      <a href="#offers">January Offer</a>
       <a href="#services">Treatments</a>
       <a href="#gallery">Glow Gallery</a>
       <a href="#find">Find us</a>
@@ -188,6 +205,7 @@ footer a{color:var(--gold-d);text-decoration:none}
   <div class="wrap">
     <div>
       <p class="eyebrow tag">Beauty &middot; Confidence &middot; Your Time</p>
+      <a class="offer-pill" href="#offers"><b>January Offer:</b> Women&rsquo;s Little Christmas Glam &euro;35 &rarr;</a>
       <h1 class="welcome">Welcome to Glow With You, a cosy beauty studio in Ladysbridge, East Cork.</h1>
       <p class="lead">Beauty and makeup have always been my passion, and over the past year I&rsquo;ve turned that passion into a profession.</p>
       <p class="lead">Offering professional makeup, dry hairstyling and upstyles, brow shaping and tinting, brow lamination, lash lifts and tinting, and facial waxing.</p>
@@ -217,6 +235,22 @@ footer a{color:var(--gold-d);text-decoration:none}
   </div>
 </section>
 
+<section class="jan-offer" id="offers">
+  <div class="wrap">
+    <div class="offer-box">
+      <p class="eyebrow">January Offer &middot; Nollaig na mBan</p>
+      <h2>Women&rsquo;s Little Christmas <span class="script" style="color:#e6c592">Glam</span></h2>
+      <p class="offer-price">&euro;35 &middot; Full Glam Makeup &amp; Lashes</p>
+      <p class="offer-dates">Wednesday 6th &bull; Thursday 7th &bull; Friday 8th &bull; Saturday 9th January</p>
+      <p class="offer-copy">Heading out with the girls for Women&rsquo;s Little Christmas? Treat yourself to Full Glam Makeup &amp; Lashes in my Ladysbridge studio. Book straight online or send me a DM on Instagram.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://glowwithyou.bookinbeautiful.ie/" target="_blank" rel="noopener">Book online</a>
+        <a class="btn btn-line" href="https://ig.me/m/glowithyou.ie" target="_blank" rel="noopener">DM on Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="services" id="services">
   <div class="wrap">
     <div class="head">
@@ -229,7 +263,7 @@ footer a{color:var(--gold-d);text-decoration:none}
         <img class="cardimg" src="/img/g-glam-makeup.jpg" alt="Glam makeup, before and after" loading="lazy" style="object-position:center 35%">
         <h3>Makeup</h3>
         <p class="intro">Soft glam through to full glam, with lashes included.</p>
-        <ul class="menu"><li><span class="n">B Perfect Full Face + Lashes</span><span class="p"><b>€40</b><small>1 hr</small></span></li><li><span class="n">Luxury Full Face + Lashes</span><span class="p"><b>€50</b><small>1 hr</small></span></li></ul>
+        <ul class="menu"><li class="offer-row"><span class="n">Women&rsquo;s Little Christmas Glam<small>January Offer &middot; Full Glam Makeup &amp; Lashes &middot; Wed 6th to Sat 9th Jan</small></span><span class="p"><b>&euro;35</b><small>1 hr</small></span></li><li><span class="n">B Perfect Full Face + Lashes</span><span class="p"><b>€40</b><small>1 hr</small></span></li><li><span class="n">Luxury Full Face + Lashes</span><span class="p"><b>€50</b><small>1 hr</small></span></li></ul>
         <a class="btn btn-gold" href="https://glowwithyou.bookinbeautiful.ie/" target="_blank" rel="noopener">Book now</a>
       </div>
       <div class="card">
